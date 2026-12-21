@@ -102,6 +102,7 @@ the fix in that page's use of the component.
 ## Sources
 
 - [Brad Frost's Atomic Design methodology](https://atomicdesign.bradfrost.com/chapter-2/) defines the levels and uses representative content and variations to test the composition.
-- For Project Start projects, use the adopted feature design readiness guide,
-  component library, screen specification, and forms and interfaces checklist
-  to locate project-specific content limits, variants, and edge cases.
+- Use any available project component library, screen specification, content
+  guidance, or interface checklist to locate documented limits, variants, and
+  edge cases. If those records are unavailable, label inferred rules and proposed
+  limits; do not present them as project requirements.

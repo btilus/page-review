@@ -1,6 +1,6 @@
 # Page Review
 
-Review whether a website or application page serves the right purpose and how well its UX and UI support that purpose. The skill produces a plain-language report with numbered recommendations and separate research notes. It is a read-only design review, with functional testing outside its scope.
+Review whether a website or application page serves the right purpose and how well its UX and UI support that purpose. The skill produces a plain-language report with numbered recommendations and separate research notes. It works with any project’s available design guidance and public sources; no Project Start standard, private document, or particular browser integration is required. It is a read-only design review, with functional testing outside its scope.
 
 This public repository contains the same skill for **Codex** and **Claude Code**. Anyone can install it without an invitation. Recipients do not need access to the private Engineering Standards repository.
 

@@ -55,7 +55,7 @@ Use the [accessibility design checks](references/accessibility-checks.md). Cover
 
 Use the [interaction pattern baseline](references/interaction-patterns.md) for each placement choice, such as page, tab, expandable section, or modal. Compare the current pattern with the simplest one that serves the task.
 
-Find the project's applicable design standards, such as its navigation and screen specifications, component library, and design readiness guidance. For projects that use the Project Start Standards, look in the adopted version for the feature design readiness guide and its forms and interfaces checklist. Label departures from adopted requirements separately from recommendations based on this skill's proposed baseline.
+Use the project's available design standards, such as navigation and screen specifications, a component library, content guidance, and an accessibility target. Check that each applies to the page and audience being reviewed. If no project standard is available, use the public sources in these guides as proposed review guidance and state the evidence limits. Label departures from documented project requirements separately from recommendations based on this skill's proposed baseline.
 
 ## Write two outputs
 

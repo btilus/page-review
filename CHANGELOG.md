@@ -1,5 +1,9 @@
 # Changes
 
+## Package 0.3.4 / Skill 0.3.2
+
+Remove internal Project Start document and standard dependencies. Use the recipient’s available project guidance or public design sources, and distinguish proposals from documented requirements. All eighteen worked examples and the review-only scope remain intact.
+
 ## Package 0.3.3 / Skill 0.3.1
 
 Complete all six reference guides with eighteen worked examples covering different page roles, task types, component layers, accessibility design findings and interaction choices. Examples are illustrative and remain within read-only design review. Source reviewed and merged in upstream PR107.

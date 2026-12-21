@@ -1,8 +1,8 @@
 {
   "repository": "btilus/projectstart-engineering-standards",
-  "commit": "d6243101f3dbbf89290fedd294e40bb3777277dd",
+  "commit": "dcf4a243bb4fa70aad1f668ca23c893237504911",
   "path": "skills/page-review",
-  "version": "0.3.1",
-  "packageDigest": "44c1e2e917a6cf15cd5f11d9e267395903ee456c6048c8173ab9b3f13c657061",
-  "review": "https://github.com/btilus/projectstart-engineering-standards/pull/107"
+  "version": "0.3.2",
+  "packageDigest": "7526304f0ac2091e22b4cddb1055095aa0e5ffa7109f0c1fc463cdc5dc3f8151",
+  "review": "https://github.com/btilus/projectstart-engineering-standards/pull/108"
 }

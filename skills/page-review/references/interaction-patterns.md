@@ -1,6 +1,6 @@
 # Baseline for choosing where page interactions belong
 
-This is proposed Project Start review guidance. Use the project's applicable
+This guide offers a proposed baseline for reviewing interaction choices. Use the project's applicable
 requirements and approved patterns to judge alignment. The sources below inform
 the design recommendations and describe expected web interaction behavior.
 
