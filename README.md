@@ -2,7 +2,7 @@
 
 Review whether a website or application page serves the right purpose and how well its UX and UI support that purpose. The skill produces a plain-language report with numbered recommendations and separate research notes. It is a read-only design review, with functional testing outside its scope.
 
-This private repository contains the same skill for **Codex** and **Claude Code**. An invited GitHub account needs read access; authenticate Git on the machine running the client. Recipients do not need access to the private Engineering Standards repository.
+This public repository contains the same skill for **Codex** and **Claude Code**. Anyone can install it without an invitation. Recipients do not need access to the private Engineering Standards repository.
 
 ## Install in Codex
 
@@ -42,7 +42,7 @@ In a Claude Code session:
 /plugin install page-review@projectstart-page-review
 ```
 
-Invoke `/page-review:page-review` with the page URL or ask Claude to use Page Review. In `/plugin`, open **Marketplaces**, select **projectstart-page-review**, and enable **auto-update**. Third-party marketplace auto-update is off by default. Git credentials must remain available for this private repository.
+Invoke `/page-review:page-review` with the page URL or ask Claude to use Page Review. In `/plugin`, open **Marketplaces**, select **projectstart-page-review**, and enable **auto-update**. Third-party marketplace auto-update is off by default. The repository is public; private Git credentials are not required.
 
 To update immediately from a terminal:
 
