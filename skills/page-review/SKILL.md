@@ -1,0 +1,82 @@
+---
+name: page-review
+description: Review a specific website or application page, screen, or prototype for its purpose, its role in the user's journey, and the quality of its UX and UI. Use when asked whether a page is doing the right job, whether to keep, split, consolidate, or remove it, how well its design serves its users, or whether to use a page, tab, expandable section, or modal. Skip implementation-only requests and functional testing or QA.
+---
+
+# Page Review
+
+Review the requested page as a product designer and strategist would. Question its rationale, its strategy, and how well its UX and UI carry them out. Accept a URL, route, design preview, screenshot, or source reference. Identify the project from the request or workspace. Use available authorized access. Find the project's decisions, requirements, design records, and prior approved versions, and check that they apply to this page, audience, and state.
+
+**This is not testing or QA.** Do not verify that features work, reconcile counts against their destinations, test saves or error handling, or run keyboard or screen reader tests. Look at the page, its realistic states and widths, and the pages around it so you can judge the experience. Following a link to see where the user lands is part of judging the journey. Confirming that the link or its data is correct is not. If you happen to notice a defect, mention it briefly as outside the scope of the review and keep going.
+
+Keep the review read-only and propose changes in the report. Use project context when you have it. When the page and the project context disagree, say so. Either one could be wrong, or the two could describe different conditions. When context is thin, still classify the page, and say plainly how much rests on project records, on what you saw, and on assumption.
+
+## Establish the page's job
+
+Begin with what the user should be able to know, decide, or do at this point in the product journey. Use the [page role and related workspaces](references/journey-and-coverage.md) guide to set the breadth of the review. Draft the intended job before you inventory the current page, so the existing interface doesn't define the whole review. For a dashboard or home page, look across the workspaces it summarizes, including important signals it doesn't currently surface.
+
+Map each distinct user outcome with the project's own names where they exist:
+
+- **User story.** Who needs to understand, decide, or accomplish what, and why? Include an observable sign of success.
+- **Capability.** What the application lets the user do in support of the story, named independently of where it appears.
+- **Role and permission.** Who can see it and who can act, where that shapes the design.
+- **Business rule.** A condition that changes what the user should see or be able to do.
+- **Page and component.** Where the user sees or acts on it now, and where it should live.
+
+A story can depend on several capabilities, and one capability can serve several stories. Label each classification as documented, observed, or assumed. Reconstructed stories are hypotheses until project evidence supports them.
+
+## Decide whether the page earns its place
+
+Use the stories and their success conditions to identify the purposes the page serves. Count user outcomes. A control, section, or required system step may support a purpose without being one.
+
+- **No supported purpose.** Recommend retiring the page or moving its useful material to an existing home. Name what to account for before removal, such as navigation and incoming links.
+- **One purpose.** Compare the page with its most natural existing home. Keep it when its own space, entry point, or return path helps the user.
+- **Several purposes.** Compare keeping them together with splitting them. Keep them together when users need the same context, compare information, or move between them in one task. Consider a separate page when users arrive with a distinct intent or need a substantial workspace.
+
+When an uncertain classification could change this decision, choose the interpretation the evidence best supports, recommend on that basis, and say what evidence would change the recommendation. Put the competing interpretation in the research notes.
+
+## Compare what the page does with what it should do
+
+For each purpose, state the intended outcome from the brief, user research, requirements, or accepted stories and rules. Compare it with what the page offers the same role in the same state. Identify what is missing, what is present without a clear purpose, what deserves more or less prominence, and what belongs elsewhere. When sources disagree with each other or with the page, show both and say what would resolve it.
+
+## Review how well the page serves each purpose
+
+For each purpose you recommend keeping, walk the user's task from their expected entry to the decision or action that should follow. Use the [purpose review lenses](references/purpose-review-lenses.md) to find design choices that help or get in the way. Use the [review prompts](references/review-scenarios.md) when the page has a matching feature, such as a total people act on or a list people work through.
+
+## Review composition, elements, and content
+
+Use the [composition and content review](references/composition-and-content.md) to break the page into its template, regions, component groups, and elements. For each element, ask what it offers now and what the user should be able to do there. Decide whether it needs better information, a clearer link, a direct action on the page, or removal. Then judge its visual priority and how it holds up with realistic content. Recommend the change at the layer that owns it. A problem found in one piece of content usually exposes a missing rule in the component or template that displays it, such as its structure, length limit, source field, or overflow behavior. Fix the rule and use the content as the example.
+
+## Review accessibility as design quality
+
+Use the [accessibility design checks](references/accessibility-checks.md). Cover contrast, type size, meaning carried by color alone, labels and headings, and target size, judged from the rendered page and its design values. Keyboard and screen reader testing are outside this review.
+
+## Review interaction patterns and standards fit
+
+Use the [interaction pattern baseline](references/interaction-patterns.md) for each placement choice, such as page, tab, expandable section, or modal. Compare the current pattern with the simplest one that serves the task.
+
+Find the project's applicable design standards, such as its navigation and screen specifications, component library, and design readiness guidance. For projects that use the Project Start Standards, look in the adopted version for the feature design readiness guide and its forms and interfaces checklist. Label departures from adopted requirements separately from recommendations based on this skill's proposed baseline.
+
+## Write two outputs
+
+### The report, written for the person who asked
+
+The report is for a person who wants insight and a punch list. An agent that needs the evidence will read the research notes. Write it as a narrative in plain language, with unnumbered headings and a single column. Use a table only for short values that gain meaning side by side.
+
+Leave out build numbers, version numbers, revision IDs, source file paths, line numbers, and step-by-step descriptions of how you worked. Don't describe checks that passed. Mention something that works well only when it shapes a recommendation, such as a pattern to keep or extend. Don't state the obvious. Every paragraph should carry a finding, a judgment, or a recommendation.
+
+Use these sections in this order:
+
+- **What I reviewed.** One short paragraph to give the reader confidence that nothing important was missed: the page and its role, the user and state you reviewed, the related pages and workspaces you looked across, the widths you viewed, the project records you relied on, and anything you could not see that might change a conclusion. Link the research notes here.
+- **Classification.** One short subheading per purpose, with one or two sentences: the user story, what the page offers for it, and whether it is documented, observed, or assumed. Name an assumption only when it could change a recommendation. Keep the derivation in the research notes.
+- **Strategy.** Is the page doing the right job? Give the decision (keep, split, consolidate, or retire) and why. Say what is missing, what doesn't belong, and what deserves more or less prominence. Take a position. When a product decision is open, make it: recommend the answer, give the reason, and say what evidence would change it.
+- **Execution.** How well does the page do that job? Give each finding a subheading that states the problem. Then explain in full what is wrong, where it is, why it is a problem, and its effect on the user. Include the specific example, wording, measurement, or comparison that makes the finding concrete. When the example is one piece of content, state the finding as the component or template behavior that allowed it, and use the content as the current case. Separate issues that need different fixes. Detail matters here: a general finding leaves the reader unsure whether the review caught the real problem.
+- **Recommendations.** One numbered punch list, ordered by user impact. Each number is one change that can be made on its own. For each, name the finding it fixes, the exact page, region, or element to change, and the proposed result, including concrete copy, placement, destination, or rule. Say what the change must preserve. Write each recommendation at the level of the fix: a component or template rule that handles every similar case, not a correction to one item. Fix a single piece of content only when it is genuinely a one-off. Label proposed copy and rules as proposals. Keep recommendation numbers stable when revising the same report.
+
+The reader decides, and the report's job is to recommend. Never hand a question to someone else: no "the owner should decide", "confirm with", "to be settled", or "provisional". Where a question is open, give the recommended answer and what would change it. Limits on what you could see belong in "What I reviewed" only when they could change a conclusion, and otherwise in the research notes.
+
+Before delivery, reread the report as its reader. Each finding should say what is wrong, why, and what to do. Each recommendation should say what to change and where. Cut anything that describes your process, repeats a pass, states the obvious, or defers a decision.
+
+### The research notes, written for an agent
+
+Save the evidence beside the report as a research notes file. Include the environment, versions, sources and their applicability, the evidence label and source for each classification, measurements, the pages and states covered, links, and what remained unseen. The research notes can be as detailed as the evidence needs.

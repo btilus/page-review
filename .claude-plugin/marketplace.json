@@ -1,0 +1,13 @@
+{
+  "name": "projectstart-page-review",
+  "owner": {
+    "name": "Project Start"
+  },
+  "plugins": [
+    {
+      "name": "page-review",
+      "source": "./",
+      "description": "Review a page\u2019s purpose, user journey, UX and UI; produce concrete design recommendations."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "page-review",
+  "version": "0.3.0",
+  "description": "Review a page\u2019s purpose, user journey, UX and UI; produce concrete design recommendations.",
+  "author": {
+    "name": "Project Start"
+  },
+  "repository": "https://github.com/btilus/page-review"
+}

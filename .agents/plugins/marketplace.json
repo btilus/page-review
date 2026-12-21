@@ -1,0 +1,20 @@
+{
+  "name": "projectstart-page-review",
+  "interface": {
+    "displayName": "Project Start Page Review"
+  },
+  "plugins": [
+    {
+      "name": "page-review",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
