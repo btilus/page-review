@@ -9,5 +9,8 @@
       "source": "./",
       "description": "Review a page\u2019s purpose, user journey, UX and UI; produce concrete design recommendations."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Private Page Review distribution for Codex and Claude Code."
+  }
 }
