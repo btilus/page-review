@@ -38,7 +38,42 @@ crowd out real work. If the rule for surfacing is undecided, recommend the
 rule, including who and what it covers, and say what would change it. Never create a failure to see how
 the page would show it.
 
-For example, an owner briefing may surface a current critical monitor failure,
-its impact, and a link to the monitoring workspace. That workspace retains
-diagnosis, history, and any recovery action requiring more context. Routine
-status can stay there unless the dashboard's agreed job calls for it.
+## Worked scope examples
+
+These examples illustrate how to choose coverage. They are not findings about a
+particular product or a fixed list of screens every review must visit.
+
+### Focused task: reschedule an appointment
+
+The user arrives from an appointment reminder and needs to choose another time.
+Inspect the reminder's destination, the rescheduling screen, and the summary the
+user expects to see afterward. Look at the appointment details needed to make
+that choice, such as location and time zone. Account administration and unrelated
+booking reports need no review unless they materially change this task.
+
+Stop when the entry, decision context, and next destination are clear enough to
+judge the screen. Assess whether the design preserves context; do not submit a
+change or test whether the reminder's data is correct.
+
+### Workflow hub: prepare a hiring decision
+
+A hiring manager needs to see which candidates need attention and what happens
+next. Inspect the candidate list, a representative candidate detail, interview
+feedback, and the decision handoff. A hiring stage with no link from the hub can
+still matter if the hub is meant to coordinate that stage.
+
+Recommend what the hub should summarize and what belongs in candidate detail.
+Stop expanding when another source would not change those recommendations;
+there is no need to inspect unrelated payroll or benefits workspaces.
+
+### Cross-workspace dashboard: prioritize today's work
+
+An owner briefing may need current exceptions from projects, billing, and service
+monitoring. Look across the relevant source workspaces, not just the links already
+on Home. A current critical monitor failure may warrant its impact and a direct
+link on Home, while diagnosis and recovery stay in monitoring. Routine status can
+remain there unless Home's agreed job calls for it.
+
+Record which sources you could inspect and which were unavailable. Stop when the
+candidate signals, their priority conditions, and their destinations are clear.
+Do not create a failure to produce an example state.

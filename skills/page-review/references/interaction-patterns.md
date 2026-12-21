@@ -34,6 +34,35 @@ to a section or view satisfies the user's need.
 - **Modals.** Is the dialog brief and tied to the current task? Are the main
   action and the way out both clear, including on a narrow layout?
 
+## Worked placement decisions
+
+These cases illustrate the comparison, rather than prescribe a pattern for every
+product. State the user's task and the evidence behind the recommended placement.
+
+### Compare plans: visible sections rather than tabs
+
+If people need to compare several plans at once, placing each plan in a different
+tab hides the comparison. Recommend a visible comparison with consistent labels,
+including a narrow-screen treatment that preserves the relationships. Tabs can
+still fit independent settings views when users work in one view at a time.
+The presence of several categories does not settle the choice by itself.
+
+### Explain a field: optional detail rather than another page
+
+If a brief explanation helps some users choose an answer, a clearly labelled
+expandable detail can keep help near the field without interrupting the task.
+Keep information required to answer correctly visible. Use a dedicated help page
+when the material is substantial or serves an independent reference task; retain
+a clear route back to the original context.
+
+### Confirm a change: brief dialog or sustained workspace
+
+A short confirmation may fit a modal when the user already understands the object
+and consequence. If deciding requires reading a history, comparing alternatives,
+or completing a substantial form, recommend a visible region or dedicated page
+with the needed context. A dedicated page should make entry and return clear.
+Judge the design; do not perform the destructive action to see whether it works.
+
 ## Sources
 
 - [GOV.UK guidance on researching user needs](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)

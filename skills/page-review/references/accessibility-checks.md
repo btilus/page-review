@@ -19,3 +19,35 @@ WCAG 2.2 AA as a proposed benchmark and label it as such.
 Report only problems in the report, each with the element, the measured value,
 the threshold, and its effect on the user. Put passing measurements and the
 methods used in the research notes.
+
+## Worked design findings
+
+These measurements are hypothetical examples, not results from a reviewed page.
+Use actual computed values and the applicable project target in a real review.
+A design finding does not establish overall accessibility conformance.
+
+### Ordinary text with insufficient contrast
+
+Suppose a due-date label is 14 CSS px at regular weight and its measured effective
+contrast is 3.2:1. Under the proposed WCAG AA benchmark, compare it with the 4.5:1
+ordinary-text threshold, not the large-text threshold. Explain that the secondary
+label is difficult to distinguish, and recommend a text/background token pairing
+that meets the applicable threshold. Record the colors, transparency, size,
+weight, and measurement method in the research notes.
+
+### Status conveyed only by color
+
+Suppose a booking list distinguishes confirmed and cancelled entries using only
+green and red dots. Recommend visible status text or another unambiguous cue
+alongside the color. Name which entries and decisions depend on that distinction.
+A message shown only on hover would leave the meaning undisclosed in the initial view. Do not
+claim that a screen reader announces the status unless it was separately tested.
+
+### Small adjacent actions on a narrow screen
+
+Suppose separate 18 by 18 CSS px edit and remove controls sit immediately beside
+each other. Compare the observed target bounds and spacing with the applicable
+target-size rule and its exceptions before reporting a failure. Recommend larger
+or more separated targets where needed, preserving which item each action affects.
+If the bounds or spacing cannot be measured from the available image, record the
+measurement limit rather than inventing dimensions or a conformance result.

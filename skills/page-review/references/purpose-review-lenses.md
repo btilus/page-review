@@ -30,6 +30,39 @@ matters to the user, and the proposed change. For example, if members need their
 balance before deciding whether to pay, and the narrow layout puts the amount
 below a promotion, move the amount and due date above the promotion.
 
+## Worked review examples
+
+The cases below are illustrative. In a real report, replace them with observed
+page details and project evidence. Use the lenses to explain a problem, rather
+than writing a separate finding for every lens that notices it.
+
+### Decision page: compare service plans
+
+Suppose a plan comparison separates each price from its included limits and puts
+important exclusions inside optional detail. The user's task is to compare the
+cost of the plans that meet their needs. Describe the missing comparison context
+as one finding. Recommend grouping price, limits, and exclusions for each plan,
+with secondary explanations available nearby. Preserve any project-required
+pricing notices. Do not claim users chose the wrong plan without user evidence.
+
+### Task page: invite a colleague
+
+Suppose the screen gives equal emphasis to inviting one person and importing a
+whole department, although the documented entry is a single-colleague request.
+Explain how the competing action obscures the expected next step. Recommend
+making the single invitation primary and giving bulk import a clearly separate
+entry. If evidence instead shows bulk import is the main task for this audience,
+that would change the emphasis recommendation.
+
+### Detail page: decide what to do about an order
+
+Suppose a narrow layout puts a long promotion ahead of the order's current state
+and available next action. Explain which information is displaced and why it is
+needed for the decision. Recommend a shared detail-page ordering rule that keeps
+current state and relevant actions together before promotions. Treat clipping as
+an observed layout issue; any prediction about time or success remains a
+hypothesis until research supports it.
+
 ## Sources
 
 - [Nielsen Norman Group on visual hierarchy](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/) and [its research on scanning patterns](https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/) inform the attention and layout lenses.

@@ -1,5 +1,9 @@
 # Changes
 
+## Package 0.3.3 / Skill 0.3.1
+
+Complete all six reference guides with eighteen worked examples covering different page roles, task types, component layers, accessibility design findings and interaction choices. Examples are illustrative and remain within read-only design review. Source reviewed and merged in upstream PR107.
+
 ## Package 0.3.2
 
 Make the distribution public at Brandon’s request and update installation guidance. No invitation or private repository access is required. The reviewed Page Review skill remains unchanged at 0.3.0.

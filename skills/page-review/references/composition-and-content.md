@@ -68,6 +68,37 @@ judgment about how the layout copes. It is not a test of the feature. Look for:
 Use content you can see on the live page as the example wherever possible, and
 name it in the finding.
 
+## Worked examples at different layers
+
+These illustrative cases show how to locate the rule that owns a finding. Use the
+real component boundaries when they are available; otherwise label the boundary
+as inferred.
+
+### Template: primary information follows secondary content
+
+Suppose several narrow detail pages place promotional or help regions ahead of
+the page's main status and next action. Recommend changing the template's region
+order. Use one observed page as the concrete example, and name the representative
+consuming pages to inspect during implementation. Moving one content item would
+leave the shared ordering problem intact.
+
+### Component group: list rows lose their action
+
+Suppose a long document title pushes the row's status and action outside a narrow
+viewport. Recommend a row structure that gives the title room to wrap while
+keeping status and action visible and associated with the same document. Specify
+what remains available when the title is shortened. Renaming that one document
+would not address other realistic titles.
+
+### Element group: an amount loses its meaning
+
+Suppose an amount, due date, and period label separate when the layout wraps. The
+amount may remain legible while the relationship becomes unclear. Recommend a
+grouping and wrapping rule that keeps the amount's label and period with it.
+Record the relevant type and spacing properties in the research notes. If the
+shared component already supports that grouping and only one page omits it, put
+the fix in that page's use of the component.
+
 ## Sources
 
 - [Brad Frost's Atomic Design methodology](https://atomicdesign.bradfrost.com/chapter-2/) defines the levels and uses representative content and variations to test the composition.
