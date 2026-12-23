@@ -79,4 +79,4 @@ Before delivery, reread the report as its reader. Each finding should say what i
 
 ### The research notes, written for an agent
 
-Save the evidence beside the report as a research notes file. Include the environment, versions, sources and their applicability, the evidence label and source for each classification, measurements, the pages and states covered, links, and what remained unseen. The research notes can be as detailed as the evidence needs.
+Save the evidence beside the report as a research notes file. Include the environment, versions, sources and their applicability, the evidence label and source for each classification, measurements, the pages and states covered, links, and what remained unseen. When using suggested checks from an external source, record which apply, their project or source basis, and any contextual exceptions. Separate documented requirements, supported design recommendations, and stylistic preferences. Do not describe a practitioner's experience or a screenshot-based judgment as measured user research. The research notes can be as detailed as the evidence needs.

@@ -34,6 +34,27 @@ to a section or view satisfies the user's need.
 - **Modals.** Is the dialog brief and tied to the current task? Are the main
   action and the way out both clear, including on a narrow layout?
 
+## Review state, disclosure, and return paths
+
+Review only states you can observe or have been given. Distinguish an empty
+collection, no filter matches, unavailable data, insufficient access, and loading.
+An add-item action fits only when adding is possible for this role and would
+resolve that state. Hiding the whole region may remove useful orientation or
+recovery guidance.
+
+For long content, compare a useful summary with an obvious route to the full
+material. Keep information needed for the current decision in view. Where people
+return to a filtered list or share a selected view, consider a stable destination
+that preserves that context. Do not recommend exposing secrets or sensitive
+filter values in a URL. Describe unobserved persistence as a proposed behavior.
+
+A row needs a visible indication of its destination before hover. A larger link
+area may help when the row has one destination; rows with selection, edit, and
+remove controls need distinguishable actions rather than one ambiguous target.
+If a dialog starts another substantial task, compare an in-place step, a
+non-modal surface, or a dedicated workspace before adding another modal layer.
+Keep cancellation and the original task's context clear.
+
 ## Worked placement decisions
 
 These cases illustrate the comparison, rather than prescribe a pattern for every
@@ -80,3 +101,6 @@ Judge the design; do not perform the destructive action to see whether it works.
   [accordions](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/),
   and [modal dialog patterns](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/).
   Use the project's applicable accessibility target for conformance findings.
+- [Nielsen Norman Group on progressive disclosure](https://www.nngroup.com/articles/progressive-disclosure/)
+  explains how to defer secondary options while keeping frequent tasks and the
+  path to additional detail discoverable.

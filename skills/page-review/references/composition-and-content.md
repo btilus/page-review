@@ -50,6 +50,24 @@ or length limit for any item. Fix only the content when it is a true one-off. La
 belong to the template. A shared component change needs a check in representative
 consuming layouts.
 
+## Check wording and competing decoration
+
+Use these prompts where the page contains the relevant content. Tie a proposed
+removal to the user's task; minimal appearance alone is not sufficient evidence.
+
+| Review area | Look for | Preserve or qualify |
+| --- | --- | --- |
+| Copy and labels | Repeated explanations, internal vocabulary, vague action names, and different terms for the same concept. Propose familiar, literal wording and specific action labels. | Required instructions, consequences, notices, and distinctions between concepts. Repetition can help in a long form or persistent summary. |
+| Form guidance | A label followed by text that only repeats it. Separate the field's name from useful format or eligibility guidance. | Instructions needed to answer correctly. Optional explanation may use clearly labelled detail; essential help should not depend on hover. |
+| Visual emphasis | Routine badges, repeated metrics, icons, dividers, or decorative treatments competing with the decision. | Orientation, audit context, comparison, brand identity, and exceptions the user needs to distinguish. An informational element can be useful without a direct action. |
+| Action priority | Several equally prominent actions competing within one task. | Independent tasks can each need an action. Recommend priority for the actual task rather than counting filled buttons across the whole screen. |
+
+Judge borders, chart marks, logos, typefaces, and decorative treatments against
+applicable project guidance and their contribution. A practitioner's preferred
+style is not an accessibility requirement or a reason to replace an accepted
+component. Reuse an appropriate shared component, and identify sibling uses
+that a change would affect.
+
 ## Check how the design holds up with realistic content
 
 For each element, consider the content it really receives. Use the live page,
@@ -64,6 +82,11 @@ judgment about how the layout copes. It is not a test of the feature. Look for:
 - Zero, missing, and exceptional content. Does the design tell the user the
   difference between "nothing to do" and "nothing known"? Does an exception
   stand out from routine content?
+- Changing states. In the states available for review, do loading regions,
+  selection styles, or revealed controls displace text or actions? Recommend
+  reserved space or a stable component structure when movement obscures the task.
+  Record unseen transitions as unknown; this review does not measure layout-shift
+  performance or test asynchronous behavior.
 
 Use content you can see on the live page as the example wherever possible, and
 name it in the finding.
@@ -99,6 +122,21 @@ Record the relevant type and spacing properties in the research notes. If the
 shared component already supports that grouping and only one page omits it, put
 the fix in that page's use of the component.
 
+### Form guidance: remove repetition while retaining the rule
+
+Suppose a supplier form repeats its field names in helper sentences, while the required
+country prefix for a tax identifier is also shown below the field. Remove the
+redundant sentences, retain the prefix instruction near the identifier, and name
+the shared field guidance rule. Hiding every helper sentence in optional detail would
+hide information needed to complete the task.
+
+### Status: distinguish noise from operational context
+
+Suppose every row has a bright routine-state badge, while a stale reading has
+no visible age. Reduce routine emphasis and make the stale state distinguishable.
+Retain the reading's timestamp when operators use it to judge whether the value
+is current. Do not remove it solely because it is not clickable.
+
 ## Sources
 
 - [Brad Frost's Atomic Design methodology](https://atomicdesign.bradfrost.com/chapter-2/) defines the levels and uses representative content and variations to test the composition.
@@ -106,3 +144,14 @@ the fix in that page's use of the component.
   guidance, or interface checklist to locate documented limits, variants, and
   edge cases. If those records are unavailable, label inferred rules and proposed
   limits; do not present them as project requirements.
+- [GOV.UK button guidance](https://design-system.service.gov.uk/components/button/)
+  supports descriptive action labels and clear primary-action emphasis.
+- [GOV.UK text input guidance](https://design-system.service.gov.uk/components/text-input/)
+  distinguishes labels from useful short hints.
+- [web.dev on layout shifts](https://web.dev/articles/cls) explains why
+  reserving space can keep content and controls from moving unexpectedly.
+- [UI review prompts from @gwevans6](https://x.com/gwevans6/status/2135441238375489556),
+  published December 22, 2026, are practitioner input for these questions.
+  The post's account of its own session analysis is not independently verified
+  user research. Apply supported principles in context rather than treating its
+  stylistic restrictions as universal rules.
