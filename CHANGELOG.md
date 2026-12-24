@@ -1,5 +1,9 @@
 # Changes
 
+## Package 0.4.0 / Skill 0.4.0
+
+Add a guide of shared principles, guardrails and design rules that apply to most applications. A project's own standards still come first, and anything taken from the shared list is labeled as the skill's baseline. Add checks for button words that don't match what they open, conflicting information, long forms, permissions stored as free text, and changes that leave a charge running. Source reviewed and merged in upstream PR115.
+
 ## Package 0.3.6 / Skill 0.3.4
 
 Add checks for realistic records, emphasis, spacing, enlarged text, named sections, screens shared across roles, what each control changes, and large screens. Sort standards into principles, guardrails and rules, and use a clear order when recommendations conflict. New worked examples cover the main additions. The review-only scope stays the same. Source reviewed and merged in upstream PR114.

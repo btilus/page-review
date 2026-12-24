@@ -58,7 +58,7 @@ Run `/reload-plugins` or start a new Claude Code session.
 
 ## One skill, two clients
 
-`skills/page-review/` contains SKILL.md, VERSION and all six reference guides. Both catalogs point at this same tree. The plugin manifests carry the distribution version. UPSTREAM.json records the reviewed source and digest. This package installs no hooks, servers, credentials, or background jobs.
+`skills/page-review/` contains SKILL.md, VERSION and all seven reference guides. Both catalogs point at this same tree. The plugin manifests carry the distribution version. UPSTREAM.json records the reviewed source and digest. This package installs no hooks, servers, credentials, or background jobs.
 
 A file or ZIP copied into a skills directory is a snapshot and does not receive plugin updates. Use the marketplace installation above when you want updates. Avoid installing a second standalone copy with the same skill name.
 

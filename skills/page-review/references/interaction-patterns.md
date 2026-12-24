@@ -161,7 +161,19 @@ permissions. In that case, look for a route back.
 look for a prompt at the point of decision. The design should name what will
 change, what will stay the same, and what the user still needs to decide. Prefer
 an explicit choice, with a way to defer when that is safe, over a silent change.
-Limit prompts to consequences that matter for this decision.
+Limit prompts to consequences that matter for this decision. When a change would leave
+something costly running, such as a scheduled charge, ask for a decision about it in the
+same step. A sentence telling the user to deal with it separately is easy to miss.
+
+**Labels and destinations.** Compare each button's words with the title and main action of
+what it opens. A button that says "Review" and opens a form for ending something puts
+people in the wrong task. Use the same verb in both places.
+
+**Agreement across the page.** Look for two parts of the page that tell different stories
+about the same thing, such as a warning beside a card that shows the same item as routine.
+
+**Related records.** When the page names a person, company, or item that has its own page,
+check that the user can open it and come back.
 
 **Ending or deleting.** Check whether the design separates something that is no
 longer current from something entered by mistake. Ending or archiving can keep

@@ -101,6 +101,15 @@ values with the project's spacing scale when one exists. Dense tables and
 deliberate groupings can justify tighter spacing, so report spacing when it
 confuses the grouping, crowds content, or looks inconsistent.
 
+## Check long forms and recorded choices
+
+- **Length.** Does fixing one value mean working through a long form? Offer a short edit
+  for one group, and keep the full form for changes made together.
+- **Saving.** On a phone, can the user reach Save without scrolling past every field?
+- **Fixed choices.** Is a status, permission, or consent a set of choices rather than free
+  text? People type the same answer in different ways, and a record of consent needs one
+  clear meaning. Include a choice for "not recorded."
+
 ## Check how the page uses a large screen
 
 Look at the page on a large screen as well as a typical one, such as 1,920 and 2,560
