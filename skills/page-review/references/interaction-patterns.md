@@ -34,6 +34,96 @@ to a section or view satisfies the user's need.
 - **Modals.** Is the dialog brief and tied to the current task? Are the main
   action and the way out both clear, including on a narrow layout?
 
+## Decide when a task needs its own space
+
+Keep a task on the page while the surrounding information helps the user do it. Give it
+a dedicated view or page when that information gets in the way. Consider one when any of
+these is true:
+
+- **More to see.** The task needs information the page doesn't show, such as several
+  years, two records, or two versions side by side.
+- **Connected changes.** The changes affect each other, so the user would review them
+  together before saving.
+- **Wider effects.** The task changes more than the item on the page, such as standing,
+  money, or another person's record.
+
+The number of fields doesn't decide it. A long form can stay on the page, and a
+one-click status change can need a guided step. When a task moves out, check that the
+user keeps the context they still need and has a clear way back. Check too that an expert
+can settle a case the design didn't plan for, with a warning and a record of the reason.
+
+## Break a full page into named sections
+
+When a page holds several distinct topics, compare a visible in-page menu of sections
+with a stack of cards that expand. Sections often suit a page people return to for
+different reasons, because each one has room to show its content in full.
+
+- Do the section names match what people come looking for? Test each with an errand.
+- Is what people need on every visit visible outside the menu or in the first section?
+- Does a problem in a closed section show without opening it?
+- Does each section use the number of columns its content needs, rather than one fixed
+  layout?
+- On a narrow screen, does the menu stay visible and show that more sections exist?
+- Does every menu item behave the same way? Each one should open a section. An item that
+  leaves the page breaks that expectation, even with an icon. Recommend a section that
+  answers the common question, with a button to the other page.
+
+Keep a short page whole, and keep content together when people compare it. An expandable
+area still suits a small amount of optional detail.
+
+## Put things at the level they belong to
+
+Place information, problems, conversations, and actions with whatever they apply to: the
+whole record, one section, or one item. Ask: "If I switch sections, should this still be
+here?"
+
+- Applying everywhere isn't enough to earn space above the sections. It must also be
+  needed often, or be costly to miss.
+- Prefer a short signal at the top with the detail below, such as the most urgent problem
+  and a count that opens the full list.
+- Keep a conversation attached to the item it is about, and check that people can reach
+  it without losing their place.
+- Check how much height the shared area takes on a narrow screen.
+
+## Lead with the work people do most
+
+Name the most prominent action, then ask whether it is the one people use most here. Look
+for evidence, such as usage data, support requests, or what the people who do the work
+say. If there is none, say that the main action is an assumption. An action that applies
+everywhere but is seldom used can sit in a menu.
+
+## Share a screen across roles, or separate it
+
+Share the screen when people work on the same thing. Hide it when they have no job there.
+
+- **Same record, different authority.** Use one screen, with abilities set by permission.
+- **Needs to know, but can't change it.** Show it read-only, with a way to hand it off.
+- **No job there.** Leave it out of the navigation, such as organization settings.
+- **Different job on the same data.** Use a separate screen.
+
+Review the screen as each role. A shared screen has failed if one role's version feels
+like a copy with buttons missing, or if someone can see a problem but has no next step.
+If most of the screen changes by role, recommend separate screens. Hiding a control is not
+access control: note that the server must enforce permissions, and don't claim that it
+does from the page alone.
+
+## Check what each control changes
+
+For each control, name what it changes: the whole page, one section, or the
+content inside a section. Then check that its position and appearance show that
+reach.
+
+- Do controls with different reach look like equals? A section switcher and a
+  filter in matching dropdowns, side by side, hide which one contains the other.
+- Is navigation above the content it switches, and is a filter beside the content
+  it narrows?
+- Can the user see the names of the other sections, at every width? A dropdown that
+  shows only the current section doesn't tell a newcomer what else is there.
+
+Test it with a concrete errand for each hidden destination: "I came here looking for
+Notes. Where would I look?" A label can clarify a control, but it doesn't reveal the
+options inside.
+
 ## Review state, disclosure, and return paths
 
 Review only states you can observe or have been given. Distinguish an empty
@@ -55,6 +145,30 @@ If a dialog starts another substantial task, compare an in-place step, a
 non-modal surface, or a dedicated workspace before adding another modal layer.
 Keep cancellation and the original task's context clear.
 
+## Review problems, consequences, and removal
+
+Judge these from the design and the states available. Do not carry out the change
+to see what happens.
+
+**Fixing a problem.** When the page shows a problem this user can resolve, look for
+a clear next step beside it. Compare resolving it in place with sending the user
+elsewhere. While the user works, check that the context and tools the task needs
+stay available, and that the design shows what changed and what is still open.
+A separate workspace fits when the fix needs substantial evidence or different
+permissions. In that case, look for a route back.
+
+**Related consequences.** When one change raises questions about something else,
+look for a prompt at the point of decision. The design should name what will
+change, what will stay the same, and what the user still needs to decide. Prefer
+an explicit choice, with a way to defer when that is safe, over a silent change.
+Limit prompts to consequences that matter for this decision.
+
+**Ending or deleting.** Check whether the design separates something that is no
+longer current from something entered by mistake. Ending or archiving can keep
+useful history, while deletion suits an error or a required erasure. Labels should
+make the difference and the effect clear. Follow the project's retention and
+privacy requirements where they apply.
+
 ## Worked placement decisions
 
 These cases illustrate the comparison, rather than prescribe a pattern for every
@@ -67,6 +181,24 @@ tab hides the comparison. Recommend a visible comparison with consistent labels,
 including a narrow-screen treatment that preserves the relationships. Tabs can
 still fit independent settings views when users work in one view at a time.
 The presence of several categories does not settle the choice by itself.
+
+### Switch sections on a phone: visible tabs rather than a dropdown
+
+Suppose a customer record shows six section tabs on a wide screen. On a phone they
+become a dropdown reading "Timeline," beside a matching dropdown reading "Recent"
+that only filters the timeline. Someone looking for Notes sees neither the word nor a
+hint that sections exist. Recommend a tab strip that scrolls sideways and visibly
+continues past the edge, with the filter moved beside the timeline's heading. Name
+which sections start off screen, and check that the most needed ones do not.
+
+### Edit a record: one view rather than a button on every card
+
+Suppose a customer record has five cards, each with its own edit button. A customer who
+moves also gives a new phone number and asks for mail instead of email. That takes two
+separate edits on two cards. Recommend one edit view for the details that change together,
+saved once, with the name and any call notes still visible. Keep a quick fix for a single
+wrong value if that is common. Move closing the account to a guided step, because it
+affects billing and access.
 
 ### Explain a field: optional detail rather than another page
 
@@ -83,6 +215,21 @@ and consequence. If deciding requires reading a history, comparing alternatives,
 or completing a substantial form, recommend a visible region or dedicated page
 with the needed context. A dedicated page should make entry and return clear.
 Judge the design; do not perform the destructive action to see whether it works.
+
+### Resolve a delivery problem: in place or in another workspace
+
+Suppose a customer record shows a returned parcel, and the only action opens a
+general issues page. If staff can confirm the address with details already on the
+record, recommend a short review beside the problem that keeps the phone number and
+order in view and then shows the result. If the fix needs carrier evidence and a
+claims form, a dedicated workspace may fit better. Name the return path either way.
+
+### End a relationship: ask about what it affects
+
+Suppose staff can remove a company's main contact, and that person also receives its
+invoices. Recommend asking who should receive invoices next, with a way to decide
+later when that is safe. State that the person's own record is kept. Offer
+deletion separately for a contact added by mistake.
 
 ## Sources
 

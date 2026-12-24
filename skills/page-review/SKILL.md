@@ -45,7 +45,7 @@ For each purpose you recommend keeping, walk the user's task from their expected
 
 ## Review composition, elements, and content
 
-Use the [composition and content review](references/composition-and-content.md) to break the page into its template, regions, component groups, and elements. For each element, ask what it offers now and what the user should be able to do there. Decide whether it needs better information, a clearer link, a direct action on the page, or removal. Then judge its visual priority and how it holds up with realistic content. Recommend the change at the layer that owns it. A problem found in one piece of content usually exposes a missing rule in the component or template that displays it, such as its structure, length limit, source field, or overflow behavior. Fix the rule and use the content as the example.
+Use the [composition and content review](references/composition-and-content.md) to break the page into its template, regions, component groups, and elements. For each element, ask what it offers now and what the user should be able to do there. Decide whether it needs better information, a clearer link, a direct action on the page, or removal. Then judge its visual priority, the balance of emphasis across the whole page, and how it holds up with realistic content. When the page shows one record at a time, compare a set of realistic records rather than one convenient example. Recommend the change at the layer that owns it. A problem found in one piece of content usually exposes a missing rule in the component or template that displays it, such as its structure, length limit, source field, or overflow behavior. Fix the rule and use the content as the example.
 
 ## Review accessibility as design quality
 
@@ -56,6 +56,33 @@ Use the [accessibility design checks](references/accessibility-checks.md). Cover
 Use the [interaction pattern baseline](references/interaction-patterns.md) for each placement choice, such as page, tab, expandable section, or modal. Compare the current pattern with the simplest one that serves the task.
 
 Use the project's available design standards, such as navigation and screen specifications, a component library, content guidance, and an accessibility target. Check that each applies to the page and audience being reviewed. If no project standard is available, use the public sources in these guides as proposed review guidance and state the evidence limits. Label departures from documented project requirements separately from recommendations based on this skill's proposed baseline.
+
+## Settle conflicts between recommendations
+
+Sort the project's standards into principles, guardrails, and rules before weighing them. Projects use different names, so use the project's own and note the match.
+
+- **Principles / Values.** What the product should be like. One can give way to another.
+- **Guardrails / Invariants.** Firm limits that protect a principle, such as never charging a card without authorization or never erasing history. These do not give way. Report a design that breaks one as a failure, however well it does elsewhere. If a guardrail blocks something people need, recommend reconsidering the guardrail itself and say which principle it protects. Do not design around it.
+- **Rules.** Specific decisions that put a principle into practice, within the guardrails. They can change or have exceptions, but never by breaking a guardrail.
+  - **Business rules** say how the organization works, such as when a payment is late. The organization decides them.
+  - **Design rules** say how the screens behave, such as every menu item opening a section. The product team decides them.
+
+To classify a standard, ask in this order. Must it hold in every case, with no exceptions? It is a guardrail. Can you check it with a yes or no? It is a rule: a business rule if another organization could reasonably decide it differently, or a design rule if it is about the screen. Does it take judgment? It is a principle.
+
+Name the principle behind each rule you apply or recommend. If a rule serves no principle, question whether it is needed. Do not change a business rule through a design recommendation. Raise it as a question for the organization.
+
+Take guardrails from the project's own sources. If you think one is missing, propose it and label it as a proposal.
+
+When two principles pull in different directions, use this order. The higher level wins.
+
+1. **Keep it true.** Meaning is clear, amounts can be explained, and history is kept.
+2. **Don't let people miss something.** Problems and related consequences are visible.
+3. **Help them finish the job.** The most common work is easiest, and unusual cases can still be settled.
+4. **Make it easy to find and read.** Emphasis, brevity, sections, and layout.
+
+Within a level, favor whatever helps the most common work. Follow the lower goal as far as the higher one allows. For example, repeat a short warning on every section even though the details have one home. Security, legal, and accessibility requirements are not part of this trade-off, and a project's own documented priorities replace this order. When a conflict shapes a recommendation, say which goal won and what it cost.
+
+When a review adds or applies a new principle, check whether it changes an earlier one, and recommend rewording the earlier one rather than leaving both to disagree.
 
 ## Write two outputs
 

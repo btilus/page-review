@@ -1,5 +1,9 @@
 # Changes
 
+## Package 0.3.6 / Skill 0.3.4
+
+Add checks for realistic records, emphasis, spacing, enlarged text, named sections, screens shared across roles, what each control changes, and large screens. Sort standards into principles, guardrails and rules, and use a clear order when recommendations conflict. New worked examples cover the main additions. The review-only scope stays the same. Source reviewed and merged in upstream PR114.
+
 ## Package 0.3.4 / Skill 0.3.2
 
 Remove internal Project Start document and standard dependencies. Use the recipient’s available project guidance or public design sources, and distinguish proposals from documented requirements. All eighteen worked examples and the review-only scope remain intact.
