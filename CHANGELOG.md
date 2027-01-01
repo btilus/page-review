@@ -1,5 +1,9 @@
 # Changes
 
+## Package 0.5.0 / Skill 0.5.0
+
+Mobile reviews now record what matters today, what fits above fixed navigation, how long rows compete for attention and whether labels agree with the content. Missing evidence stays unverified. Compare revisions under matching conditions. Reviewed in upstream PR117.
+
 ## Package 0.4.0 / Skill 0.4.0
 
 Add a guide of shared principles, guardrails and design rules that apply to most applications. A project's own standards still come first, and anything taken from the shared list is labeled as the skill's baseline. Add checks for button words that don't match what they open, conflicting information, long forms, permissions stored as free text, and changes that leave a charge running. Source reviewed and merged in upstream PR115.

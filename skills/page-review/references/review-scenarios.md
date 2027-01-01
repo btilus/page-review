@@ -57,3 +57,18 @@ trying to make. Recommend keeping relevant filters near the list and making each
 row's status and destination distinguishable. Describe sorting or return-position
 behavior as a design recommendation unless it was observed; do not claim it
 works from source inspection alone.
+
+## Worked mobile comparison
+
+A returning member needs to renew before Friday. A small “Account” link sits
+above a large welcome message and instructions. The first viewport ends before
+the renewal action. Record the priority and first-screen findings separately
+in the notes. In the report, explain once how the welcome text hides the
+deadline and recommend a visible renewal action with the due date.
+
+Two adjacent, multi-line benefit descriptions look as heavy as the renewal
+action. Review them together. If the only image shows one short description,
+leave the repeated-emphasis check unverified. If a yearly fee is labeled
+“Monthly”, flag the conflicting periods without claiming which value is right.
+Compare the revision at the same size with the same descriptions, dates and
+fixed navigation. A cropped image of the button cannot establish the result.

@@ -49,6 +49,17 @@ For each purpose you recommend keeping, walk the user's task from their expected
 
 Use the [composition and content review](references/composition-and-content.md) to break the page into its template, regions, component groups, and elements. For each element, ask what it offers now and what the user should be able to do there. Decide whether it needs better information, a clearer link, a direct action on the page, or removal. Then judge its visual priority, the balance of emphasis across the whole page, and how it holds up with realistic content. When the page shows one record at a time, compare a set of realistic records rather than one convenient example. Recommend the change at the layer that owns it. A problem found in one piece of content usually exposes a missing rule in the component or template that displays it, such as its structure, length limit, source field, or overflow behavior. Fix the rule and use the content as the example.
 
+## Check what people see first
+
+For each mobile state reviewed, record the following four judgments in the research notes. Use **pass**, **finding** or **unverified** for each, with a reason and a reference to the evidence. Mark an inapplicable check as such and explain why. A missing capture or an unrepresentative sample cannot support a pass. Report visible problems even when other evidence is missing.
+
+1. **Priority today.** Name the person, their immediate need and the one action or fact that should stand out. Consider deadlines, seasonal work and what changes for a returning user. Compare the intended priority with what actually draws attention first. A visible link alone does not establish prominence.
+2. **First screen.** Capture the entire initial viewport at the observed width and height with fixed navigation in place. Record the first usable action and the first useful record visible without scrolling. Flag routine guidance that pushes the user's work out of sight. With supplied images, use only what the frame establishes.
+3. **Repeated emphasis.** Inspect at least two adjacent, realistically long records together in context. Compare headings, repeated text and the primary action. Record computed weights when available. Label visual estimates as such. Flag repeated emphasis that competes with the decision even when every component follows its style guide. Equal weights alone do not prove a problem.
+4. **Meaning in context.** Read each sampled record together with its labels, values, dates and units. Include contrasting defaults and deliberate choices when available. Flag visible conflicts such as “once a week” beside “Daily”. Describe the ambiguity and leave verification of stored data to a separate engineering check.
+
+When reviewing a revision, repeat the affected checks with the same role, records, timing and viewport. Keep matched captures and record any differences that limit comparison. Carry unresolved findings and material gaps into the report. Keep passing checks in the notes.
+
 ## Review accessibility as design quality
 
 Use the [accessibility design checks](references/accessibility-checks.md). Cover contrast, type size, meaning carried by color alone, labels and headings, and target size, judged from the rendered page and its design values. Keyboard and screen reader testing are outside this review.
